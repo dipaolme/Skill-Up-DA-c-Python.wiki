@@ -11,6 +11,12 @@ Se opto entre:
 - sin archivo de configuracion, seteando logger, formatter, handler de manera "manual", dentro del mismo dag
 - con archivo de configuracion
 
+## Sistema de archivo
+se opto entre:
+
+- guardar los archivos generedos en las carpetas que proveia astro por default (include, tests, dags, etc)
+- montar nuevos volumenes costumizados 
+
 ## Transformacion
 
 - columna Age : cond de filtrado **> 18**. Como muchos datos no cumplian con el criterio de filtrado, cada grupo tomo la decision de manera personal de como imputar dichos datos (mediana, media, numero fijo, numeros randomizados entre ciertas edades, etc)   
