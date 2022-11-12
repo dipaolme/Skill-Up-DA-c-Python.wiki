@@ -11,11 +11,14 @@ Se opto entre:
 - sin archivo de configuracion, seteando logger, formatter, handler de manera "manual", dentro del mismo dag
 - con archivo de configuracion
 
-## transformacion
+## Transformacion
 
 - columna Age : filtrada '> 18'. Como muchos datos no cumplian con el criterio de filtrado, cada grupo tomo la decision de manera personal de como imputar dichos datos (mediana, media, numero fijo, numeros randomizados entre ciertas edades, etc)   
 
 - output txt : sep ='\t'
 
-## dags dinamicos 
+## Dags dinamicos 
+se opto entre:
 
+- dags factory + yaml
+- genrator.py + template.jinja2 + yaml
