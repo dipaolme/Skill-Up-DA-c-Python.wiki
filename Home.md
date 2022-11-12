@@ -21,7 +21,7 @@ se opto entre:
 
 - columna Age : cond de filtrado **> 18**. Como muchos datos no cumplian con el criterio de filtrado, cada grupo tomo la decision de manera personal de como imputar dichos datos (mediana, media, numero fijo, numeros randomizados entre ciertas edades, etc)   
 
-- output txt : sep ='\t'
+- output txt : **sep ='\t'**
 
 ## Dags dinamicos 
 se opto entre:
