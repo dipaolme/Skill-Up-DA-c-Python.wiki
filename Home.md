@@ -70,4 +70,4 @@ se optó entre:
 ## Storytelling 
 El análisis de los datos normalizados, se realizó en notebooks de Colab o Jupyter. 
 A partir de gráficas usando las librerías Seaborn y Matplotlib, se buscó algún tipo de estructura en los datos que hablara de algún patrón de comportamiento o arrojara algún KPI. Las conlusiones en este sentido, se incluyen en los notebooks.
-Hay un notebook (archivo .ipynb) por grupo de univerdidades en la el directorio assets/notebooks.
+Hay un notebook (archivo .ipynb) por grupo de univerdidades en el directorio assets/notebooks.
